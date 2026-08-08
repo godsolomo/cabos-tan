@@ -1,40 +1,66 @@
 # CABOS TAN
 
-## Vehicle Assistance & Automotive Technology Platform
+## Trusted Automotive Network
 
-CABOS TAN is a digital automotive service platform designed to connect vehicle owners with practical vehicle assistance and automotive services.
+CABOS TAN is the automotive branch of the wider CABOS ecosystem — **Cyber African Based Operating System**.
 
-### 🚗 Services
+CABOS TAN stands for **Trusted Automotive Network** and focuses on building practical digital solutions for vehicle owners, automotive services, roadside assistance, and automotive technology.
+
+## 🚗 What CABOS TAN Does
+
+CABOS TAN is designed to connect vehicle owners with trusted automotive services and practical digital tools.
+
+### Services
 
 - Emergency Towing
-- Vehicle Inspection
 - Vehicle Assistance
-- Automotive Support
+- Vehicle Inspection
+- Automotive Services
+- Roadside Support
 - Digital Vehicle Services
+- Automotive Technology Solutions
 
-### 💻 Technology
+## 💻 Technology
+
+CABOS TAN is being developed using modern web technologies and AI-assisted development.
 
 - HTML
 - CSS
 - JavaScript
-- AI-assisted development
-- Responsive web design
+- Artificial Intelligence
+- Automation
+- Responsive Web Design
 
-### 🎯 Vision
+## 🌍 Part of the CABOS Ecosystem
 
-CABOS TAN is part of the wider CABOS technology vision — building practical digital solutions that solve real-world problems through technology, artificial intelligence, automation and cybersecurity.
+CABOS TAN is not a separate company from CABOS.
 
-### 👨🏽‍💻 Creator
+It is a specialized branch of the wider **CABOS** technology vision.
 
-**Solomon Dada**
+**CABOS**  
+Cyber African Based Operating System
 
-AI & Creative Technology Builder  
-Web Creator | AI Video Creator | Cybersecurity Learner
+**CABOS NG**  
+The main CABOS website and digital platform carrying the broader CABOS ecosystem and functions.
 
-### 🌍 Project
+**CABOS TAN**  
+Trusted Automotive Network — the automotive-focused branch of CABOS.
 
-CABOS — Cyber African Based Operating System
+## 🎯 Vision
 
-Website: https://cabosng.com
+To build trusted, practical, and accessible digital automotive solutions that help vehicle owners find assistance, services, and technology when they need it.
 
-GitHub: https://github.com/godsolomo
+## 👨🏾‍💻 Creator
+
+Created by **Solomon Dada**, a digital creator and technology builder exploring Artificial Intelligence, web development, cybersecurity, automation, and creative technology.
+
+## 🔗 Main Platform
+
+**CABOS NG**  
+The main website and home of the wider CABOS ecosystem.
+
+---
+
+**CABOS TAN — Trusted Automotive Network**
+
+*Building trusted automotive technology for real-world needs.*
